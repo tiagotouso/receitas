@@ -1,8 +1,8 @@
-# 📘 Receitas Balanceadas da Família Touso 🥗✨
+# 📋 Receitas Balanceadas da Família Touso — Índice em Lista 🥗✨
 
 > Um acervo prático, saboroso e nutritivo com **receitas balanceadas da Família Touso**, distribuídas em 7 momentos do dia — do café da manhã à ceia, passando por lanches pré-treino e sobremesas leves. Todas com tempo de preparo, calorias e tabela nutricional completa.
 
-🖼️ **[Abrir Galeria Visual com Imagens (3 Colunas)](INDEX_IMAGEM.md)**
+🖼️ **[Ver Índice em Imagens](INDEX_IMAGEM.md)**
 
 ---
 

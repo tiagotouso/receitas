@@ -2,7 +2,7 @@
 
 *Opções leves com proteínas e gorduras boas para uma noite tranquila.*
 
-🖼️ **[Ver Índice com Imagens (Galeria Visual)](INDEX_IMAGEM.md)**
+🖼️ **[Ver Índice em Imagens](INDEX_IMAGEM.md)**
 
 ---
 
@@ -21,4 +21,4 @@
 
 ---
 
-🖼️ [« Galeria da Categoria](INDEX_IMAGEM.md) | 📘 [« Receitas Balanceadas da Família Touso](../INDEX_IMAGEM.md) | 🏠 [« Página Inicial](../../README.md)
+🖼️ [« Ver Índice em Imagens](INDEX_IMAGEM.md) | 📘 [« Receitas Balanceadas da Família Touso](../INDEX_IMAGEM.md) | 🏠 [« Página Inicial](../../README.md)

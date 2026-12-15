@@ -1,8 +1,8 @@
-# 🖼️ Galeria Visual — Receitas Balanceadas da Família Touso 🥗✨
+# 🖼️ Receitas Balanceadas da Família Touso — Índice em Imagens 🥗✨
 
 > Explore visualmente todas as **receitas balanceadas da Família Touso**! Clique na foto ou no nome de qualquer prato para abrir a receita completa.
 
-📋 [Alternar para Índice em Lista Completa](INDEX_LISTA.md) · 🏠 [Voltar para a Página Inicial](../README.md)
+📋 [Ver Índice em Lista](INDEX_LISTA.md) · 🏠 [Voltar para a Página Inicial](../README.md)
 
 ---
 
@@ -120,4 +120,4 @@
 
 ---
 
-📋 [« Ver Índice em Tabela Completa](INDEX_LISTA.md) | 🏠 [« Voltar para a Página Inicial](../README.md)
+📋 [« Ver Índice em Lista](INDEX_LISTA.md) | 🏠 [« Voltar para a Página Inicial](../README.md)

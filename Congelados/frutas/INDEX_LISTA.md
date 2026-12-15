@@ -2,7 +2,7 @@
 
 Guias práticos para congelar frutas brasileiras em casa preservando sabor, textura, vitaminas e nutrientes.
 
-🖼️ **[Ver Índice com Imagens (Galeria Visual)](INDEX_IMAGEM.md)**
+🖼️ **[Ver Índice em Imagens](INDEX_IMAGEM.md)**
 
 ---
 
@@ -32,4 +32,4 @@ Guias práticos para congelar frutas brasileiras em casa preservando sabor, text
 
 ---
 
-🖼️ [« Galeria de Frutas](INDEX_IMAGEM.md) | ❄️ [« Guia de Congelados](../INDEX_IMAGEM.md) | 🏠 [« Página Inicial](../../README.md)
+🖼️ [« Ver Índice em Imagens](INDEX_IMAGEM.md) | ❄️ [« Receitas de Congelados da Família Touso](../INDEX_IMAGEM.md) | 🏠 [« Página Inicial](../../README.md)

@@ -1,8 +1,8 @@
-# 🖼️ Frutas — Guia de Congelamento (Galeria Visual) 🍓❄️
+# 🖼️ Frutas — Receitas de Congelados da Família Touso 🍓❄️
 
 > Veja como congelar cada fruta em casa mantendo o sabor, a textura e todos os nutrientes. Clique na foto ou no nome para abrir o guia completo.
 
-📋 **[Ver Índice em Lista (Tabela Completa)](INDEX_LISTA.md)** · ❄️ [Voltar ao Guia de Congelados](../INDEX_IMAGEM.md) · 🏠 [Página Inicial](../../README.md)
+📋 **[Ver Índice em Lista](INDEX_LISTA.md)** · ❄️ [Receitas de Congelados da Família Touso](../INDEX_IMAGEM.md) · 🏠 [Página Inicial](../../README.md)
 
 ---
 
@@ -25,4 +25,4 @@
 
 ---
 
-📋 [« Ver Índice em Lista](INDEX_LISTA.md) | ❄️ [« Voltar ao Guia de Congelados](../INDEX_IMAGEM.md) | 🏠 [« Página Inicial](../../README.md)
+📋 [« Ver Índice em Lista](INDEX_LISTA.md) | ❄️ [« Receitas de Congelados da Família Touso](../INDEX_IMAGEM.md) | 🏠 [« Página Inicial](../../README.md)
