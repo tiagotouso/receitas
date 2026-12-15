@@ -12,8 +12,20 @@
 
 ---
 
+### 📊 Tabela Nutricional (por porção)
+
+| Nutriente                       | Quantidade                              |
+|:------------------------------- |:--------------------------------------- |
+| **Calorias**                    | 755 kcal |
+| **Carboidratos Totais**         | 57.4 g |
+| **Carboidratos Líquidos (CHO)** | **54.1 g** *(valor para contagem/bolus)* |
+| **Proteínas**                   | 54.3 g |
+| **Gorduras Totais**             | 35.0 g |
+| **Fibras Alimentares**          | 3.3 g |
+
+---
 ### 📷 Foto do Prato 🤤
-![Lasanha de Carne Moída](../imagens/1c107be6-4613-43ef-afc0-5a3d7a86f1e8.png)  
+![Lasanha de Carne Moída](1c107be6-4613-43ef-afc0-5a3d7a86f1e8.png)  
 
 ---
 

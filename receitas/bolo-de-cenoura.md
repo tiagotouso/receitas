@@ -11,8 +11,20 @@ O clássico bolo de cenoura brasileiro, super fofinho, feito no liquidificador e
 
 ---
 
+### 📊 Tabela Nutricional (por porção)
+
+| Nutriente                       | Quantidade                              |
+|:------------------------------- |:--------------------------------------- |
+| **Calorias**                    | 630 kcal |
+| **Carboidratos Totais**         | 106.8 g |
+| **Carboidratos Líquidos (CHO)** | **104.3 g** *(valor para contagem/bolus)* |
+| **Proteínas**                   | 8.9 g |
+| **Gorduras Totais**             | 19.1 g |
+| **Fibras Alimentares**          | 2.5 g |
+
+---
 ### 📷 Foto do Prato
-![Bolo de Cenoura](../imagens/98422ed3-a483-42b7-8add-288c3509d8e4.png)  
+![Bolo de Cenoura](98422ed3-a483-42b7-8add-288c3509d8e4.png)  
 
 ---
 

@@ -11,8 +11,20 @@
 
 ---
 
+### 📊 Tabela Nutricional (por porção)
+
+| Nutriente                       | Quantidade                              |
+|:------------------------------- |:--------------------------------------- |
+| **Calorias**                    | 118 kcal |
+| **Carboidratos Totais**         | 11.6 g |
+| **Carboidratos Líquidos (CHO)** | **11.5 g** *(valor para contagem/bolus)* |
+| **Proteínas**                   | 3.4 g |
+| **Gorduras Totais**             | 6.4 g |
+| **Fibras Alimentares**          | 0.1 g |
+
+---
 ### 📷 Foto do Prato 🤤
-![Foto do prato](../imagens/009b0aca-3551-48b5-ac1e-9516c6b105ce.png)
+![Foto do prato](009b0aca-3551-48b5-ac1e-9516c6b105ce.png)
 
 ---
 

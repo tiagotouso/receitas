@@ -11,8 +11,20 @@ Uma combinação clássica e irresistível de mousse cremosa de maracujá com um
 
 ---
 
+### 📊 Tabela Nutricional (por porção)
+
+| Nutriente                       | Quantidade                              |
+|:------------------------------- |:--------------------------------------- |
+| **Calorias**                    | 855 kcal |
+| **Carboidratos Totais**         | 90.0 g |
+| **Carboidratos Líquidos (CHO)** | **88.2 g** *(valor para contagem/bolus)* |
+| **Proteínas**                   | 13.8 g |
+| **Gorduras Totais**             | 49.4 g |
+| **Fibras Alimentares**          | 1.8 g |
+
+---
 ### 📷 Foto do Prato
-![Mousse de Maracujá com Chocolate](../imagens/2502a964-ba77-4561-b735-10372ef2486f.png)  
+![Mousse de Maracujá com Chocolate](2502a964-ba77-4561-b735-10372ef2486f.png)  
 
 ---
 

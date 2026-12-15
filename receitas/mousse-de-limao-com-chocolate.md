@@ -11,8 +11,20 @@ Uma deliciosa combinação de mousse de limão azedinho e cremoso com uma cobert
 
 ---
 
+### 📊 Tabela Nutricional (por porção)
+
+| Nutriente                       | Quantidade                              |
+|:------------------------------- |:--------------------------------------- |
+| **Calorias**                    | 335 kcal |
+| **Carboidratos Totais**         | 39.9 g |
+| **Carboidratos Líquidos (CHO)** | **38.8 g** *(valor para contagem/bolus)* |
+| **Proteínas**                   | 5.8 g |
+| **Gorduras Totais**             | 17.0 g |
+| **Fibras Alimentares**          | 1.1 g |
+
+---
 ### 📷 Foto do Prato
-![Mousse de Limão com Chocolate](../imagens/b5f5c760-023e-4079-89c4-ff39332698ac.png)  
+![Mousse de Limão com Chocolate](b5f5c760-023e-4079-89c4-ff39332698ac.png)  
 
 ---
 

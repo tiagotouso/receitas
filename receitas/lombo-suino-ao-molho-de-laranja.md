@@ -11,8 +11,20 @@ Uma deliciosa peça de lombo suíno marinada com alecrim, assada no forno e serv
 
 ---
 
+### 📊 Tabela Nutricional (por porção)
+
+| Nutriente                       | Quantidade                              |
+|:------------------------------- |:--------------------------------------- |
+| **Calorias**                    | 235 kcal |
+| **Carboidratos Totais**         | 5.6 g |
+| **Carboidratos Líquidos (CHO)** | **5.5 g** *(valor para contagem/bolus)* |
+| **Proteínas**                   | 29.9 g |
+| **Gorduras Totais**             | 10.4 g |
+| **Fibras Alimentares**          | 0.1 g |
+
+---
 ### 📷 Foto do Prato
-![Lombo Suíno ao Molho de Laranja](../imagens/6e27167d-f6bb-41a4-aaaf-f4478a233c31.png)  
+![Lombo Suíno ao Molho de Laranja](6e27167d-f6bb-41a4-aaaf-f4478a233c31.png)  
 
 ---
 

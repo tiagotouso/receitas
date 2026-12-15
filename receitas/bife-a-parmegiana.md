@@ -11,8 +11,20 @@
 
 ---
 
+### 📊 Tabela Nutricional (por porção)
+
+| Nutriente                       | Quantidade                              |
+|:------------------------------- |:--------------------------------------- |
+| **Calorias**                    | 465 kcal |
+| **Carboidratos Totais**         | 22.0 g |
+| **Carboidratos Líquidos (CHO)** | **20.0 g** *(valor para contagem/bolus)* |
+| **Proteínas**                   | 38.8 g |
+| **Gorduras Totais**             | 25.4 g |
+| **Fibras Alimentares**          | 2.0 g |
+
+---
 ### 📷 Foto do Prato 🤤
-![Bife à Parmegiana](../imagens/be8c0715-9988-417d-8153-2bfb37f40192.png)  
+![Bife à Parmegiana](be8c0715-9988-417d-8153-2bfb37f40192.png)  
 
 ---
 
