@@ -69,4 +69,4 @@ O clássico bolo de cenoura brasileiro, super fofinho, feito no liquidificador e
 
 ---
 
-📖 [« Voltar para o Índice Geral](../../README.md) | 🍰 [« Voltar para o Índice de Doces](../INDEX_DOCES.md) | 📋 [« Voltar ao Índice Completo](../INDEX_COMPLETO.md)
+🍰 [« Voltar para Doces](INDEX_IMAGEM.md) | 🍳 [« Receitas da Família Touso](../INDEX_IMAGEM.md) | 🏠 [« Página Inicial](../../README.md)

@@ -10,7 +10,7 @@ Aqui você encontra o jeito mais prático e seguro de congelar cada alimento em 
 
 | Categoria | Descrição |
 | :--- | :--- |
-| **[🍓 Frutas](frutas/INDEX_IMAGEM.md)** | 21 guias de frutas brasileiras para sucos, vitaminas, sobremesas e receitas |
+| **[🍓 Frutas](frutas/INDEX_LISTA.md)** | 21 guias de frutas brasileiras para sucos, vitaminas, sobremesas e receitas |
 
 ---
 
@@ -42,4 +42,4 @@ Aqui você encontra o jeito mais prático e seguro de congelar cada alimento em 
 
 ---
 
-🖼️ [« Ver Índice em Imagens](INDEX_IMAGEM.md) | 🏠 [« Voltar para a Página Inicial](../README.md)
+🖼️ [« Ver Índice em Imagens](INDEX_IMAGEM.md) | 🏠 [« Voltar para a Página Inicial](../INDEX_LISTA.md)

@@ -1,4 +1,4 @@
-# 🖼️ 🥗 Almoço — Galeria Visual
+# 🥗 Almoço
 
 > Pratos substanciais, ricos em nutrientes, proteínas e equilíbrio. Clique na foto ou no nome para abrir a receita completa.
 

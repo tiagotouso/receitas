@@ -62,4 +62,4 @@ Uma deliciosa combinação de mousse de limão azedinho e cremoso com uma cobert
 
 ---
 
-📖 [« Voltar para o Índice Geral](../../README.md) | 🍰 [« Voltar para o Índice de Doces](../INDEX_DOCES.md) | 📋 [« Voltar ao Índice Completo](../INDEX_COMPLETO.md)
+🍰 [« Voltar para Doces](INDEX_IMAGEM.md) | 🍳 [« Receitas da Família Touso](../INDEX_IMAGEM.md) | 🏠 [« Página Inicial](../../README.md)

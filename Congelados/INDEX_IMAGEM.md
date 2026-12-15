@@ -1,4 +1,4 @@
-# 🖼️ Receitas de Congelados da Família Touso — Índice em Imagens ❄️🥗
+# ❄️ Receitas de Congelados da Família Touso 🥗
 
 > Aqui você encontra o jeito mais prático e seguro de congelar cada alimento em casa, preservando o sabor, a textura e todos os nutrientes. Clique na foto ou no nome para abrir o guia completo.
 

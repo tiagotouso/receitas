@@ -1,4 +1,4 @@
-# 🖼️ 🍓 Sobremesas — Galeria Visual
+# 🍓 Sobremesas
 
 > Doces leves e saborosos feitos com ingredientes naturais e menos açúcar refinado. Clique na foto ou no nome para abrir a receita completa.
 

@@ -1,4 +1,4 @@
-# 🖼️ 🍲 Jantar — Galeria Visual
+# 🍲 Jantar
 
 > Preparações leves e confortáveis para encerrar o dia com sabor e equilíbrio. Clique na foto ou no nome para abrir a receita completa.
 

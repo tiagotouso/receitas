@@ -1,4 +1,4 @@
-# 🖼️ Receitas Balanceadas da Família Touso — Índice em Imagens 🥗✨
+# 🥗 Receitas Balanceadas da Família Touso ✨
 
 > Explore visualmente todas as **receitas balanceadas da Família Touso**! Clique na foto ou no nome de qualquer prato para abrir a receita completa.
 
@@ -8,10 +8,13 @@
 
 ## 📑 Ir Direto para o Momento do Dia
 
-| 🍳 [Café da Manhã](#-1-café-da-manhã) | 🥗 [Almoço](#-2-almoço) | 🥑 [Lanche da Tarde](#-3-lanche-da-tarde) |
-| :---: | :---: | :---: |
-| 🍲 [Jantar](#-4-jantar) | 🌙 [Ceia](#-5-ceia) | 🍓 [Sobremesas](#-6-sobremesas) |
-| | 🏋️ [Lanche Pré-Treino](#️-7-lanche-pré-treino) | |
+- 🍳 [Café da Manhã](#-1-café-da-manhã)
+- 🥗 [Almoço](#-2-almoço)
+- 🥑 [Lanche da Tarde](#-3-lanche-da-tarde)
+- 🍲 [Jantar](#-4-jantar)
+- 🌙 [Ceia](#-5-ceia)
+- 🍓 [Sobremesas](#-6-sobremesas)
+- 🏋️ [Lanche Pré-Treino](#️-7-lanche-pré-treino)
 
 ---
 

@@ -2,7 +2,7 @@
 
 > Bolos, mousses, sobremesas, bolinhos e guloseimas da nossa família.
 
-🖼️ **[Ver Índice em Imagens](INDEX_IMAGEM.md)** · 📖 [Todas as Receitas](../INDEX_LISTA.md) · 🏠 [Página Inicial](../../README.md)
+🖼️ **[Ver Índice em Imagens](INDEX_IMAGEM.md)** · 📖 [Todas as Receitas](../INDEX_LISTA.md) · 🏠 [Página Inicial](../../INDEX_LISTA.md)
 
 ---
 
@@ -19,4 +19,4 @@
 
 ---
 
-🖼️ [« Ver Índice em Imagens](INDEX_IMAGEM.md) | 📖 [« Voltar para Todas as Receitas](../INDEX_LISTA.md) | 🏠 [« Página Inicial](../../README.md)
+🖼️ [« Ver Índice em Imagens](INDEX_IMAGEM.md) | 📖 [« Voltar para Todas as Receitas](../INDEX_LISTA.md) | 🏠 [« Página Inicial](../../INDEX_LISTA.md)

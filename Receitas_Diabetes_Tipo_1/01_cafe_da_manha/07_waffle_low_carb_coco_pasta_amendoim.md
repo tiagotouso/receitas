@@ -59,4 +59,4 @@
 
 ---
 
-🖼️ [« Galeria da Categoria](INDEX_IMAGEM.md) | 📋 [« Lista](INDEX_LISTA.md) | 📘 [« Livro](../INDEX_IMAGEM.md) | 🏠 [« Página Inicial](../../README.md)
+🖼️ [« Voltar para Categoria](INDEX_IMAGEM.md) | 🥗 [« Receitas Balanceadas da Família Touso](../INDEX_IMAGEM.md) | 🏠 [« Página Inicial](../../README.md)

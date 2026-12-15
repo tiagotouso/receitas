@@ -1,4 +1,4 @@
-# 🖼️ Receitas da Família Touso — Índice em Imagens 📖
+# 🍳 Receitas da Família Touso 📖
 
 > Bem-vindo ao nosso livro de receitas caseiras! Clique na foto ou no nome de qualquer prato para abrir a receita completa.
 

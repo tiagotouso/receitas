@@ -1,4 +1,4 @@
-# 🖼️ 🍳 Café da Manhã — Galeria Visual
+# 🍳 Café da Manhã
 
 > Opções nutritivas e saborosas para começar o dia com energia estável. Clique na foto ou no nome para abrir a receita completa.
 

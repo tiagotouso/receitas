@@ -1,4 +1,4 @@
-# 🖼️ Frutas — Receitas de Congelados da Família Touso 🍓❄️
+# 🍓 Frutas — Receitas de Congelados da Família Touso ❄️
 
 > Veja como congelar cada fruta em casa mantendo o sabor, a textura e todos os nutrientes. Clique na foto ou no nome para abrir o guia completo.
 

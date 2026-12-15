@@ -32,4 +32,4 @@ Guias práticos para congelar frutas brasileiras em casa preservando sabor, text
 
 ---
 
-🖼️ [« Ver Índice em Imagens](INDEX_IMAGEM.md) | ❄️ [« Receitas de Congelados da Família Touso](../INDEX_IMAGEM.md) | 🏠 [« Página Inicial](../../README.md)
+🖼️ [« Ver Índice em Imagens](INDEX_IMAGEM.md) | ❄️ [« Receitas de Congelados da Família Touso](../INDEX_LISTA.md) | 🏠 [« Página Inicial](../../INDEX_LISTA.md)

@@ -1,4 +1,4 @@
-# 🖼️ 🌙 Ceia — Galeria Visual
+# 🌙 Ceia
 
 > Opções leves com proteínas e gorduras boas para uma noite tranquila. Clique na foto ou no nome para abrir a receita completa.
 

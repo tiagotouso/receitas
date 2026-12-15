@@ -1,4 +1,4 @@
-# 🖼️ Receitas Doces — Galeria Visual 🍰
+# 🍰 Receitas Doces
 
 > Bolos, mousses, sobremesas, bolinhos e guloseimas da nossa família. Clique na foto ou no nome para abrir a receita completa.
 

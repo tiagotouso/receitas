@@ -10,13 +10,13 @@
 
 | #   | Momento do Dia                                                         | Quantidade  | Acesso Rápido                                |
 |:---:|:---------------------------------------------------------------------- |:-----------:|:--------------------------------------------:|
-| 1   | [🍳 Café da Manhã](#-1-café-da-manhã-10-receitas)                      | 10 receitas | [Ver Categoria](01_cafe_da_manha/INDEX_IMAGEM.md)   |
-| 2   | [🥗 Almoço](#-2-almoço-10-receitas)                                    | 10 receitas | [Ver Categoria](02_almoco/INDEX_IMAGEM.md)          |
-| 3   | [🥑 Lanche da Tarde](#-3-lanche-da-tarde-10-receitas)                  | 10 receitas | [Ver Categoria](03_lanche_da_tarde/INDEX_IMAGEM.md) |
-| 4   | [🍲 Jantar](#-4-jantar-10-receitas)                                    | 10 receitas | [Ver Categoria](04_jantar/INDEX_IMAGEM.md)          |
-| 5   | [🌙 Ceia](#-5-ceia-10-receitas)                                        | 10 receitas | [Ver Categoria](05_ceia/INDEX_IMAGEM.md)            |
-| 6   | [🍓 Sobremesas](#-6-sobremesas-10-receitas)                            | 10 receitas | [Ver Categoria](06_sobremesas/INDEX_IMAGEM.md)      |
-| 7   | [🏋️ Lanche Pré-Treino](#️-7-lanche-pré-treino---academia-10-receitas) | 10 receitas | [Ver Categoria](07_pre_treino/INDEX_IMAGEM.md)      |
+| 1   | [🍳 Café da Manhã](#-1-café-da-manhã-10-receitas)                      | 10 receitas | [Ver Categoria](01_cafe_da_manha/INDEX_LISTA.md)   |
+| 2   | [🥗 Almoço](#-2-almoço-10-receitas)                                    | 10 receitas | [Ver Categoria](02_almoco/INDEX_LISTA.md)          |
+| 3   | [🥑 Lanche da Tarde](#-3-lanche-da-tarde-10-receitas)                  | 10 receitas | [Ver Categoria](03_lanche_da_tarde/INDEX_LISTA.md) |
+| 4   | [🍲 Jantar](#-4-jantar-10-receitas)                                    | 10 receitas | [Ver Categoria](04_jantar/INDEX_LISTA.md)          |
+| 5   | [🌙 Ceia](#-5-ceia-10-receitas)                                        | 10 receitas | [Ver Categoria](05_ceia/INDEX_LISTA.md)            |
+| 6   | [🍓 Sobremesas](#-6-sobremesas-10-receitas)                            | 10 receitas | [Ver Categoria](06_sobremesas/INDEX_LISTA.md)      |
+| 7   | [🏋️ Lanche Pré-Treino](#️-7-lanche-pré-treino---academia-10-receitas) | 10 receitas | [Ver Categoria](07_pre_treino/INDEX_LISTA.md)      |
 
 ---
 
@@ -153,4 +153,4 @@
 
 ---
 
-🏠 [« Voltar para a Página Inicial](../README.md)
+🏠 [« Voltar para a Página Inicial](../INDEX_LISTA.md)

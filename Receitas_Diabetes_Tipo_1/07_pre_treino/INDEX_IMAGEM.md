@@ -1,4 +1,4 @@
-# 🖼️ 🏋️ Lanche Pré-Treino — Galeria Visual
+# 🏋️ Lanche Pré-Treino
 
 > Combinações equilibradas de carboidratos e proteínas magras para dar energia ao treino. Clique na foto ou no nome para abrir a receita completa.
 

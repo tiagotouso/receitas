@@ -1,4 +1,4 @@
-# 🖼️ Cozinha da Família Touso — Índice em Imagens 🍳🥗❄️
+# 🍳 Cozinha da Família Touso 🥗❄️
 
 > Bem-vindo ao nosso cantinho de receitas da família! Clique na capa ou no nome de um dos livros para abrir.
 

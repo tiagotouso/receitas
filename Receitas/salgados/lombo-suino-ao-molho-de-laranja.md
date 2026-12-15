@@ -74,4 +74,4 @@ Uma deliciosa peça de lombo suíno marinada com alecrim, assada no forno e serv
 
 ---
 
-📖 [« Voltar para o Índice Geral](../../README.md) | 🍕 [« Voltar para o Índice de Salgados](../INDEX_SALGADOS.md) | 📋 [« Voltar ao Índice Completo](../INDEX_COMPLETO.md)
+🍕 [« Voltar para Salgados](INDEX_IMAGEM.md) | 🍳 [« Receitas da Família Touso](../INDEX_IMAGEM.md) | 🏠 [« Página Inicial](../../README.md)

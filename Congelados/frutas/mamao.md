@@ -146,4 +146,4 @@
 
 ---
 
-🖼️ [« Galeria de Frutas](INDEX_IMAGEM.md) | 📋 [« Lista](INDEX_LISTA.md) | ❄️ [« Guia de Congelados](../INDEX_IMAGEM.md) | 🏠 [« Página Inicial](../../README.md)
+🍓 [« Voltar para Frutas](INDEX_IMAGEM.md) | ❄️ [« Receitas de Congelados da Família Touso](../INDEX_IMAGEM.md) | 🏠 [« Página Inicial](../../README.md)

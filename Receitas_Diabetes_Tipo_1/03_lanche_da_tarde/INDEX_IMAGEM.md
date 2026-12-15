@@ -1,4 +1,4 @@
-# 🖼️ 🥑 Lanche da Tarde — Galeria Visual
+# 🥑 Lanche da Tarde
 
 > Snacks práticos e equilibrados para manter a disposição ao longo da tarde. Clique na foto ou no nome para abrir a receita completa.
 

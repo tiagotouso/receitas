@@ -1,4 +1,4 @@
-# 🖼️ Receitas Salgadas — Galeria Visual 🍕
+# 🍕 Receitas Salgadas
 
 > Pratos principais, carnes, massas, tortas, assados e lanches da nossa família. Clique na foto ou no nome para abrir a receita completa.
 

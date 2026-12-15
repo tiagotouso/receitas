@@ -7,13 +7,13 @@ Escolha uma categoria abaixo ou navegue direto pela tabela completa de pratos pa
 
 ---
 
-## 📂 Índices por Categoria
+## 📂 Categorias
 
-| Categoria | O que você encontra | Galeria | Lista |
-| :--- | :--- | :---: | :---: |
-| **🍰 Doces** | Bolos, mousses, sobremesas, bolinhos e guloseimas | [🖼️ Galeria](doces/INDEX_IMAGEM.md) | [📋 Lista](INDEX_DOCES.md) |
-| **🍕 Salgados** | Pratos principais, carnes, massas, tortas e lanches | [🖼️ Galeria](salgados/INDEX_IMAGEM.md) | [📋 Lista](INDEX_SALGADOS.md) |
-| **📋 Lista Completa** | Todas as receitas organizadas por tipo e preparo | [🖼️ Galeria](INDEX_IMAGEM.md) | [📋 Completa](INDEX_COMPLETO.md) |
+| Categoria | O que você encontra |
+| :--- | :--- |
+| **[🍰 Doces](doces/INDEX_LISTA.md)** | Bolos, mousses, sobremesas, bolinhos e guloseimas |
+| **[🍕 Salgados](salgados/INDEX_LISTA.md)** | Pratos principais, carnes, massas, tortas e lanches |
+| **[📋 Lista Completa](INDEX_COMPLETO.md)** | Todas as receitas organizadas por tipo, tempo e dificuldade |
 
 ---
 
@@ -47,4 +47,4 @@ Escolha uma categoria abaixo ou navegue direto pela tabela completa de pratos pa
 
 ---
 
-🖼️ [« Ver Índice em Imagens](INDEX_IMAGEM.md) | 🏠 [« Voltar para a Página Inicial](../README.md)
+🖼️ [« Ver Índice em Imagens](INDEX_IMAGEM.md) | 🏠 [« Voltar para a Página Inicial](../INDEX_LISTA.md)
